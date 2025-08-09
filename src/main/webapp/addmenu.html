@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Menu Item - USFOODS</title>
+  <link rel="stylesheet" href="addmenu.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">USFOODS</div>
+    <div class="navbar-right">
+      <a href="callRestaurantServlet" class="nav-link">Home</a>
+      <a href="cart.jsp" class="nav-link">Cart</a>
+      <a href="callOrderServlet" class="nav-link">Orders</a>
+      <a href="profile.jsp" class="nav-link">Profile</a>
+    </div>
+  </nav>
+  <main>
+  
+    <div class="form-container">
+      <h1>Add Menu Item</h1>
+      <form id="addMenuForm" action="callAddMenuServlet" method="post" autocomplete="off">
+        <label>Menu ID
+          <input type="text" name="menuid" required>
+        </label>
+        <label>Item Name
+          <input type="text" name="itemname" required>
+        </label>
+        <label>Description
+          <textarea name="description" required rows="2"></textarea>
+        </label>
+        <label>Price
+          <input type="number" name="price" min="1" required>
+        </label>
+        <label>Is Available
+          <select name="isavailable" required>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </label>
+        <label>Rating
+          <input type="number" name="rating" min="1" max="5" step="0.1" required>
+        </label>
+        <label>Image Path
+          <input type="text" name="imagepath" required placeholder="e.g. /images/menuitem.jpg">
+        </label>
+        <button type="submit" class="submit-btn">Add Menu Item</button>
+      </form>
+    </div>   
+  </main>
+</body>
+</html>

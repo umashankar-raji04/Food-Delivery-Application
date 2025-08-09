@@ -1,0 +1,67 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #2d0b4e 0%, #4b2067 60%, #ffb86b 100%);
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+}
+
+h1 {
+    color: #fff;
+    font-size: 3.2rem;
+    margin-bottom: 28px;
+    letter-spacing: 2px;
+    font-family: 'Georgia', serif;
+    text-shadow: 0 2px 12px #a259e6, 0 1px 0 #2d0b4e;
+    text-align: center;
+}
+
+.quote {
+    color: #e0b3ff;
+    font-style: italic;
+    margin-bottom: 36px;
+    font-size: 1.4rem;
+    text-shadow: 0 1px 8px #4b2067;
+    text-align: center;
+}
+
+.question {
+    color: #fff;
+    margin-bottom: 22px;
+    font-size: 1.2rem;
+    text-shadow: 0 1px 8px #4b2067;
+    text-align: center;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+.vintage-btn {
+    display: inline-block;
+    padding: 16px 44px;
+    background: linear-gradient(90deg, #a259e6 0%, #6c38a2 100%);
+    color: #fff;
+    border: 2px solid #ffb86b;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    transition: background 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s, border 0.2s;
+    box-shadow: 0 2px 12px rgba(162, 89, 230, 0.18);
+}
+
+.vintage-btn:hover, .vintage-btn:focus {
+    background: linear-gradient(90deg, #ffb86b 0%, #a259e6 100%);
+    color: #2d0b4e;
+    border: 2px solid #fff;
+    transform: scale(1.08);
+    box-shadow: 0 4px 24px #ffb86b99, 0 2px 8px #a259e6;
+    cursor: pointer;
+} 
